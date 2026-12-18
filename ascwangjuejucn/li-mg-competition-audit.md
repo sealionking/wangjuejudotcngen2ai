@@ -13,15 +13,6 @@ order: 3
 en:
   title: "Li⁺/Mg²⁺ Competition: A Critical Audit of an Over-propagated Claim"
   excerpt: The claim that lithium works by competing with Mg²⁺ at magnesium-dependent enzymes fails as an unconditional statement. It survives only under strict site-level constraints — and IMPase, the most cited lithium target, is not a competitive case at all.
-ja:
-  title: "Li⁺/Mg²⁺ 競争：無制限に拡散したリチウム機序説の批判的監査"
-  excerpt: リチウムが Mg²⁺ 依存酵素と競合して作用するという通説は、無条件の命題としては成立しない。部位レベルの厳密な拘束条件の下でのみ部分的に成り立ち、最も引用される標的 IMPase は競合型ですらない。
-fr:
-  title: "Compétition Li⁺/Mg²⁺ : audit critique d'une affirmation sur-diffusée"
-  excerpt: L'affirmation selon laquelle le lithium agit en concurrençant le Mg²⁺ sur les enzymes magnésium-dépendantes ne tient pas comme proposition inconditionnelle. Elle ne survit que sous des contraintes strictes de site — et l'IMPase, cible la plus citée, n'est pas un cas compétitif.
-kr:
-  title: "Li⁺/Mg²⁺ 경쟁: 무제한으로 퍼진 리튬 기전 주장의 비판적 감사"
-  excerpt: 리튬이 Mg²⁺ 의존 효소에서 마그네슘과 경쟁하여 작용한다는 통설은 무조건적 명제로는 성립하지 않는다. 부위 수준의 엄격한 제약 조건 하에서만 부분적으로 성립하며, 가장 많이 인용되는 표적인 IMPase는 경쟁형조차 아니다.
 ---
 
 # "Li⁺/Mg²⁺ 竞争"说法的批判性综述：一个被无约束传播的概念及其边界
